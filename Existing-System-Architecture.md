@@ -1,11 +1,11 @@
 # Existing System Architecture
 
 ## 
-![Architecture Diagram](https://github.com/2024-SWN90017-18/MT-Updating-Matilda/assets/97969553/eb65d768-0748-48fb-848d-ea0ef2addc87)
+![eb65d768-0748-48fb-848d-ea0ef2addc87](https://github.com/user-attachments/assets/a5c74e24-c8f2-43f2-9c05-cd90dfa7defc)
 *Figure 2: Architecture diagram of MATILDA*
 
 ##
-![Workflow](https://github.com/2024-SWN90017-18/MT-Updating-Matilda/assets/97969553/7b87a4d3-f9e6-4c9f-ac57-72ab8a1860f3)
+![7b87a4d3-f9e6-4c9f-ac57-72ab8a1860f3](https://github.com/user-attachments/assets/5209e846-de17-4a19-afa4-99bb208fa06c)
 *Figure 3: Architecture diagram of Instance Space Analysis system*
 
 ## Summary
